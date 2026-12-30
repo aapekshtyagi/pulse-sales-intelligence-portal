@@ -1,0 +1,12 @@
+# never commit data or secrets
+*.xlsx
+*.xls
+*.csv
+*.json
+!package.json
+credentials*
+token*
+*.env
+.env*
+__pycache__/
+Pulse_Hub/
