@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="50" viewBox="0 0 820 50">
+<style>
+.t{font:600 26px 'Segoe UI',Inter,Arial,sans-serif;fill:#7c3aed;opacity:0}
+.l1{animation:show 12s infinite 0s}.l2{animation:show 12s infinite 4s}.l3{animation:show 12s infinite 8s}
+@keyframes show{0%{opacity:0;transform:translateY(12px)}4%{opacity:1;transform:translateY(0)}29%{opacity:1;transform:translateY(0)}33%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+</style>
+<text class="t l1" x="410" y="34" text-anchor="middle">15 report mails → 1 smart link</text>
+<text class="t l2" x="410" y="34" text-anchor="middle">Ask your sales data in plain English</text>
+<text class="t l3" x="410" y="34" text-anchor="middle">Works even when the network doesn't</text>
+</svg>
