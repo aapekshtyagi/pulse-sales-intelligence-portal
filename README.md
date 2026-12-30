@@ -163,7 +163,7 @@ The first page went live on day 1 and the full portal on day 3, built by one per
 ### ⭐ If this gave you an idea for your own team, star the repo — it helps others find it.
 
 **Aapeksh Tyagi** · Sales MIS · automation & practical AI for business
-<br>Also see my **sales reporting automation (RPA)** repo — the pipeline Pulse is built on.
+<br>Also see my <a href="https://github.com/aapekshtyagi/Daily-Sales-Reports-Automation"><b>Daily Sales Reports Automation (RPA)</b></a> repo — the pipeline Pulse is built on.
 
 <sub>© Aapeksh Tyagi. All rights reserved. For viewing and learning only — see <a href="LICENSE">LICENSE</a>. No company data, names or production code are included.</sub>
 
